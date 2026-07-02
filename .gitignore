@@ -1,0 +1,14 @@
+# Segurança: nada de chaves/segredos no repositório
+.env
+.env.*
+*.key
+secrets.*
+config.local.js
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
